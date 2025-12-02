@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "291753184077",
+    "project_id": "uang-5552b",
+    "storage_bucket": "uang-5552b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:291753184077:android:c435917b96536bcdbe8504",
+        "android_client_info": {
+          "package_name": "com.example.aplikasi_keuangan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQzc_Lhy0k2GPa6JnBIxTRNLQqWGjQZL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
