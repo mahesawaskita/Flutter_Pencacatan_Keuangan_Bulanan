@@ -1,6 +1,5 @@
-# aplikasi_keuangan
-
-A new Flutter project.
+# Flutter_Pencacatan_Keuangan_Bulanan
+Aplikasi pencatatan keuangan bulanan berbasis Flutter dengan fitur tambah, hapus, dan analisis pengeluaran.
 
 ## Getting Started
 
