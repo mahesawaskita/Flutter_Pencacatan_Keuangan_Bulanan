@@ -1,15 +1,9 @@
-# Flutter_Pencacatan_Keuangan_Bulanan
-Aplikasi pencatatan keuangan bulanan berbasis Flutter dengan fitur tambah, hapus, dan analisis pengeluaran.
+# Aplikasi Pencatat Keuangan Bulanan
+Saya membuat aplikasi ini agar pengguna bisa mengatur dan memantau pengeluaran dan pemasukan menjadi lebih efisien, terdapat beberapa fitur menarik yang layak untuk anda coba.
 
-## Getting Started
+## Instalasi
+Langkah-langkah untuk menginstall:
+1. Clone repo
+2. Install dependencies
+3. Jalankan program
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
